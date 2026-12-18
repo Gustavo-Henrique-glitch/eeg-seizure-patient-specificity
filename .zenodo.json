@@ -1,0 +1,20 @@
+{
+  "title": "Patient specificity in EEG-based epileptic seizure detection: code and analysis pipeline",
+  "description": "Code for dataset generation, model training and evaluation, covariance and delta analyses, and figure generation for the CHB-MIT and TUSZ experiments reported in the associated manuscript.",
+  "creators": [
+    {
+      "name": "Pinheiro, Gustavo Henrique Mendes",
+      "affiliation": "Universidade Católica de Pernambuco (UNICAP)"
+    },
+    {
+      "name": "Fernandes, Sérgio Murilo Maciel",
+      "affiliation": "Universidade Católica de Pernambuco (UNICAP)"
+    }
+  ],
+  "keywords": ["epilepsy", "EEG", "seizure detection", "patient specificity",
+               "machine learning", "CHB-MIT", "TUSZ"],
+  "license": "MIT",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "language": "eng"
+}

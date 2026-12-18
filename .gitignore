@@ -1,0 +1,44 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Raw and derived data (TUSZ licensing; large CSVs)
+data/
+outputs/
+*.edf
+*.csv_bi
+*.csv
+*.parquet
+*.npy
+*.npz
+
+# Notebook outputs and checkpoints
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+*.out
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# IDE/system
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Backup
+_backup_original/
+_backup/
+
+# IDE/system
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+.cloud-attachments/
+.freebuff/
