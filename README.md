@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/github/1502471885.svg)](https://doi.org/10.5281/zenodo.25396522)
+
 # EEG-based epileptic seizure detection — patient specificity
 
 Code and analysis pipeline for EEG-based epileptic seizure detection using
